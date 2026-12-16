@@ -32,12 +32,12 @@
                             400: '#DCD1BE',
                         },
                         gold: {
-                            200: '#F3E5AB',
-                            300: '#E5CA84',
-                            400: '#D4AF37',
-                            500: '#C5A059',
-                            600: '#9E7B36',
-                            700: '#785B23',
+                            200: '#EFE6D4',
+                            300: '#E0D2B6',
+                            400: '#CDB993',
+                            500: '#BCA57E',
+                            600: '#8C7653',
+                            700: '#6B5A3F',
                         },
                         bronze: {
                             700: '#5C4F3D',
@@ -60,8 +60,8 @@
         :root {
             --paper: #F7F3EC;
             --paper-texture: url('images/textura-papel.jpg');
-            --gold-rich: #C5A059;
-            --gold-deep: #9E7B36;
+            --gold-rich: #BCA57E;
+            --gold-deep: #8C7653;
             --bronze-text: #3B3226;
         }
 
@@ -98,15 +98,15 @@
 
         /* Gradiente Metálico Dourado para Textos e Títulos */
         .gold-foil-text {
-            background: linear-gradient(135deg, #8F6B29 0%, #D4AF37 32%, #B58E43 55%, #E7CE8A 78%, #8F6B29 100%);
+            background: linear-gradient(135deg, #9A8361 0%, #BDA47A 35%, #A88F68 60%, #C9B48E 85%, #9A8361 100%);
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
-            filter: drop-shadow(0 1px 1px rgba(255, 255, 255, 0.85));
+            filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.7));
         }
 
         .gold-foil-bg {
-            background: linear-gradient(135deg, #8F6B29 0%, #C9A23F 35%, #B58E43 60%, #D9BB6E 85%, #9E7B36 100%);
+            background: linear-gradient(135deg, #A9916B 0%, #C2AC85 40%, #B39C76 70%, #C9B590 100%);
         }
 
         /* ================================================================ */
@@ -314,8 +314,8 @@
             <div class="env-pocket-wrap" aria-hidden="true">
                 <div class="env-pocket">
                     <svg class="env-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
-                        <polyline points="0,100 50,54 100,100" fill="none" stroke="#C5A059" stroke-opacity="0.45" stroke-width="1" vector-effect="non-scaling-stroke"/>
-                        <polyline points="0,0 50,54 100,0" fill="none" stroke="#C5A059" stroke-opacity="0.7" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+                        <polyline points="0,100 50,54 100,100" fill="none" stroke="#BCA57E" stroke-opacity="0.45" stroke-width="1" vector-effect="non-scaling-stroke"/>
+                        <polyline points="0,0 50,54 100,0" fill="none" stroke="#BCA57E" stroke-opacity="0.7" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
                     </svg>
                 </div>
             </div>
@@ -324,7 +324,7 @@
             <div class="env-flap-wrap" aria-hidden="true">
                 <div class="env-flap">
                     <svg class="env-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
-                        <polyline points="0,0 50,100 100,0" fill="none" stroke="#C5A059" stroke-opacity="0.9" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                        <polyline points="0,0 50,100 100,0" fill="none" stroke="#BCA57E" stroke-opacity="0.9" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
                     </svg>
                 </div>
             </div>
@@ -367,7 +367,7 @@
                     <a href="#contagem" class="text-bronze-800 hover:text-gold-600 transition-colors hidden sm:inline">Contagem</a>
                     <a href="#mensagem" class="text-bronze-800 hover:text-gold-600 transition-colors">Mensagem</a>
                     <a href="#programacao" class="text-bronze-800 hover:text-gold-600 transition-colors">Programação</a>
-                    <a href="#confirmacao" class="px-4 py-1.5 rounded-full gold-foil-bg text-cream-50 hover:brightness-110 transition-all shadow-sm border border-gold-300/60">
+                    <a href="#confirmacao" class="px-4 py-1.5 rounded-full gold-foil-bg text-cream-50 hover:brightness-105 transition-all shadow-sm border border-gold-300/60">
                         Confirmar
                     </a>
                 </nav>
@@ -443,19 +443,19 @@
                     role="timer"
                     aria-label="Tempo restante até a formatura"
                 >
-                    <div class="paper-card w-[4.6rem] sm:w-28 py-4 sm:py-6 rounded-2xl border border-gold-500/40 shadow-[0_12px_30px_-14px_rgba(158,123,54,0.45)] flex flex-col items-center gap-1">
+                    <div class="paper-card w-[4.6rem] sm:w-28 py-4 sm:py-6 rounded-2xl border border-gold-500/40 shadow-[0_12px_30px_-14px_rgba(140,118,83,0.3)] flex flex-col items-center gap-1">
                         <span id="cd-days" class="font-serif gold-foil-text text-4xl sm:text-6xl font-semibold leading-none tabular-nums">00</span>
                         <span class="font-sans uppercase tracking-[0.2em] text-gold-700 text-[10px] sm:text-xs">Dias</span>
                     </div>
-                    <div class="paper-card w-[4.6rem] sm:w-28 py-4 sm:py-6 rounded-2xl border border-gold-500/40 shadow-[0_12px_30px_-14px_rgba(158,123,54,0.45)] flex flex-col items-center gap-1">
+                    <div class="paper-card w-[4.6rem] sm:w-28 py-4 sm:py-6 rounded-2xl border border-gold-500/40 shadow-[0_12px_30px_-14px_rgba(140,118,83,0.3)] flex flex-col items-center gap-1">
                         <span id="cd-hours" class="font-serif gold-foil-text text-4xl sm:text-6xl font-semibold leading-none tabular-nums">00</span>
                         <span class="font-sans uppercase tracking-[0.2em] text-gold-700 text-[10px] sm:text-xs">Horas</span>
                     </div>
-                    <div class="paper-card w-[4.6rem] sm:w-28 py-4 sm:py-6 rounded-2xl border border-gold-500/40 shadow-[0_12px_30px_-14px_rgba(158,123,54,0.45)] flex flex-col items-center gap-1">
+                    <div class="paper-card w-[4.6rem] sm:w-28 py-4 sm:py-6 rounded-2xl border border-gold-500/40 shadow-[0_12px_30px_-14px_rgba(140,118,83,0.3)] flex flex-col items-center gap-1">
                         <span id="cd-minutes" class="font-serif gold-foil-text text-4xl sm:text-6xl font-semibold leading-none tabular-nums">00</span>
                         <span class="font-sans uppercase tracking-[0.2em] text-gold-700 text-[10px] sm:text-xs">Min</span>
                     </div>
-                    <div class="paper-card w-[4.6rem] sm:w-28 py-4 sm:py-6 rounded-2xl border border-gold-500/40 shadow-[0_12px_30px_-14px_rgba(158,123,54,0.45)] flex flex-col items-center gap-1">
+                    <div class="paper-card w-[4.6rem] sm:w-28 py-4 sm:py-6 rounded-2xl border border-gold-500/40 shadow-[0_12px_30px_-14px_rgba(140,118,83,0.3)] flex flex-col items-center gap-1">
                         <span id="cd-seconds" class="font-serif gold-foil-text text-4xl sm:text-6xl font-semibold leading-none tabular-nums">00</span>
                         <span class="font-sans uppercase tracking-[0.2em] text-gold-700 text-[10px] sm:text-xs">Seg</span>
                     </div>
@@ -469,7 +469,7 @@
 
         <!-- Seção de Agradecimento Exclusivo da Drª Kívia Alencar -->
         <section id="mensagem" class="py-12 sm:py-16 px-4 sm:px-6">
-            <div class="paper-card max-w-3xl mx-auto rounded-3xl p-7 sm:p-12 border border-gold-500/30 shadow-[0_14px_38px_-12px_rgba(158,123,54,0.25)] text-center fade-up-element relative overflow-hidden">
+            <div class="paper-card max-w-3xl mx-auto rounded-3xl p-7 sm:p-12 border border-gold-500/30 shadow-[0_14px_38px_-12px_rgba(140,118,83,0.2)] text-center fade-up-element relative overflow-hidden">
                 <div class="absolute top-3 left-3 w-6 h-6 border-t-2 border-l-2 border-gold-400/60 rounded-tl-xl"></div>
                 <div class="absolute top-3 right-3 w-6 h-6 border-t-2 border-r-2 border-gold-400/60 rounded-tr-xl"></div>
                 <div class="absolute bottom-3 left-3 w-6 h-6 border-b-2 border-l-2 border-gold-400/60 rounded-bl-xl"></div>
@@ -584,7 +584,7 @@
 
 
                     <!-- Card 3: Recepção no Bêra D'água Orla -->
-                    <div class="paper-card rounded-3xl p-7 border-2 border-gold-400/70 shadow-xl flex flex-col justify-between text-center fade-up-element relative">
+                    <div class="paper-card rounded-3xl p-7 border border-gold-400/60 shadow-lg flex flex-col justify-between text-center fade-up-element relative">
                         <div>
                             <!-- Taças brindando -->
                             <div class="w-16 h-16 mx-auto mb-5 rounded-full gold-foil-bg text-cream-50 flex items-center justify-center border border-gold-200 shadow-md">
@@ -614,7 +614,7 @@
                                 href="https://www.google.com/maps/search/?api=1&query=B%C3%AAra+D'%C3%A1gua+Orla+-+Bar+e+Restaurante+-+Orla+II+-+Centro,+Petrolina+-+PE,+56300-000"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full gold-foil-bg text-cream-50 hover:brightness-110 text-sm font-sans font-medium shadow-sm transition-all"
+                                class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full gold-foil-bg text-cream-50 hover:brightness-105 text-sm font-sans font-medium shadow-sm transition-all"
                             >
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
@@ -634,14 +634,11 @@
         <!-- ===================================================================== -->
         <section id="confirmacao" class="py-14 sm:py-24 px-4 sm:px-6 relative">
             <div class="max-w-2xl mx-auto">
-                <div class="gold-foil-bg rounded-[36px] p-1 sm:p-1.5 shadow-2xl fade-up-element">
+                <div class="bg-gold-400/50 rounded-[36px] p-px shadow-[0_18px_44px_-18px_rgba(107,90,63,0.35)] fade-up-element">
                     <div class="paper-card rounded-[32px] p-6 sm:p-12">
 
                         <div class="text-center mb-8">
-                            <span class="font-serif italic uppercase tracking-[0.22em] text-gold-600 text-xs sm:text-sm font-semibold">
-                                R.S.V.P.
-                            </span>
-                            <h2 class="font-script gold-foil-text text-4xl sm:text-6xl mt-1 py-1">
+                            <h2 class="font-script gold-foil-text text-4xl sm:text-6xl py-1">
                                 Confirmação de Presença
                             </h2>
                             <p class="font-serif italic text-bronze-700 text-lg sm:text-xl mt-2">
@@ -714,7 +711,7 @@
 
                             <button 
                                 type="submit"
-                                class="w-full py-3.5 px-6 rounded-full gold-foil-bg hover:brightness-110 text-cream-50 font-serif italic text-xl tracking-wide shadow-lg hover:shadow-xl border border-gold-200/70 transition-all transform active:scale-[0.99] cursor-pointer flex items-center justify-center gap-2.5"
+                                class="w-full py-3.5 px-6 rounded-full gold-foil-bg hover:brightness-105 text-cream-50 font-serif italic text-xl tracking-wide shadow-lg hover:shadow-xl border border-gold-200/70 transition-all transform active:scale-[0.99] cursor-pointer flex items-center justify-center gap-2.5"
                             >
                                 <svg class="w-5 h-5" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
                                     <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
@@ -744,7 +741,7 @@
                                 href="https://wa.me/558791984573" 
                                 target="_blank" 
                                 rel="noopener noreferrer"
-                                class="inline-flex items-center justify-center gap-2 px-5 py-2 rounded-full bg-gold-500 text-white hover:bg-gold-600 font-serif italic text-base transition-colors shadow-sm"
+                                class="inline-flex items-center justify-center gap-2 px-5 py-2 rounded-full gold-foil-bg text-cream-50 hover:brightness-105 font-serif italic text-base transition-colors shadow-sm"
                             >
                                 Abrir conversa no WhatsApp novamente
                             </a>
