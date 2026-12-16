@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite de Formatura | Drª Kívia Alencar - Odontologia</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cormorant Garamond, Great Vibes & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Configuração de Cores Off-White & Dourado Metálico -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: {
+                            50: '#FFFFFF',
+                            100: '#FBF9F5',
+                            200: '#F4EFE6',
+                            300: '#EAE2D3',
+                            400: '#DCD1BE',
+                        },
+                        gold: {
+                            200: '#F3E5AB',
+                            300: '#E5CA84',
+                            400: '#D4AF37',
+                            500: '#C5A059',
+                            600: '#9E7B36',
+                            700: '#785B23',
+                        },
+                        bronze: {
+                            700: '#5C4F3D',
+                            800: '#463B2D',
+                            900: '#3B3226',
+                            950: '#261F17',
+                        }
+                    },
+                    fontFamily: {
+                        script: ['"Great Vibes"', 'cursive'],
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --cream-bg: #FBF9F5;
+            --cream-card: #F4EFE6;
+            --gold-rich: #C5A059;
+            --gold-bright: #D4AF37;
+            --gold-deep: #9E7B36;
+            --bronze-text: #3B3226;
+        }
+
+        body {
+            background-color: var(--cream-bg);
+            color: var(--bronze-text);
+            font-family: 'Cormorant Garamond', serif;
+            overflow-x: hidden;
+        }
+
+        /* Textura de Papel Off-White com Relevo Floral / Copo-de-Leite (Inspirada na referência 17.07.44) */
+        .embossed-offwhite-bg {
+            background-color: #F7F4EE;
+            background-image: 
+                radial-gradient(circle at 50% 25%, rgba(255, 255, 255, 0.75) 0%, rgba(236, 229, 216, 0.55) 100%),
+                url("data:image/svg+xml,%3Csvg width='220' height='220' viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cg id='calla-relief'%3E%3C!-- Flor Copo-de-Leite / Lírio em alto-relevo claro --%3E%3Cpath d='M110 28 C142 36, 156 68, 134 98 C122 114, 114 128, 110 155 C106 128, 98 114, 86 98 C64 68, 78 36, 110 28 Z' fill='%23FAF8F4' stroke='%23DFD8CA' stroke-width='2.2'/%3E%3Cpath d='M110 34 C135 42, 146 68, 128 92 C118 105, 112 118, 110 138' fill='none' stroke='%23FFFFFF' stroke-width='2'/%3E%3Cpath d='M110 56 L110 92' stroke='%23D6CEBE' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M109 56 L109 92' stroke='%23FFFFFF' stroke-width='1.2' stroke-linecap='round'/%3E%3C!-- Nervuras delicadas --%3E%3Cpath d='M110 46 Q128 60 124 84 M110 52 Q92 64 96 86' fill='none' stroke='%23E5DFD2' stroke-width='1.1'/%3E%3C!-- Folhas botânicas onduladas --%3E%3Cpath d='M110 155 C138 142, 168 146, 182 166 C158 174, 132 170, 110 155 Z' fill='%23F6F2EA' stroke='%23DDD5C5' stroke-width='1.8'/%3E%3Cpath d='M110 172 C82 158, 52 162, 38 182 C62 190, 88 186, 110 172 Z' fill='%23F6F2EA' stroke='%23DDD5C5' stroke-width='1.8'/%3E%3Cpath d='M110 155 L110 215' stroke='%23DCD4C4' stroke-width='2'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23calla-relief'/%3E%3Cuse href='%23calla-relief' x='110' y='110' opacity='0.75'/%3E%3Cuse href='%23calla-relief' x='-110' y='110' opacity='0.75'/%3E%3Cuse href='%23calla-relief' x='110' y='-110' opacity='0.75'/%3E%3Cuse href='%23calla-relief' x='-110' y='-110' opacity='0.75'/%3E%3C/svg%3E");
+            background-size: cover, 220px 220px;
+        }
+
+        /* Textura sutil de papel algodão para o interior */
+        .cream-paper-texture {
+            background-color: #FBF9F5;
+            background-image: radial-gradient(rgba(158, 123, 54, 0.06) 1px, transparent 0);
+            background-size: 26px 26px;
+        }
+
+        /* Gradiente Metálico Dourado para Textos e Títulos */
+        .gold-foil-text {
+            background: linear-gradient(135deg, #8F6B29 0%, #D4AF37 32%, #B58E43 55%, #E7CE8A 78%, #8F6B29 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 1px 1px rgba(255, 255, 255, 0.85));
+        }
+
+        /* Aba superior do envelope em Off-White com relevo e filete dourado */
+        .envelope-flap-offwhite {
+            position: relative;
+            background-color: #F8F5EE;
+            background-image: 
+                linear-gradient(180deg, rgba(255, 255, 255, 0.7) 0%, rgba(244, 239, 230, 0.65) 75%, rgba(226, 217, 202, 0.85) 100%),
+                url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23DFD7C8' stroke-width='1.8'%3E%3Cpath d='M90 22 C116 30, 126 56, 108 82 C98 96, 93 108, 90 130 C87 108, 82 96, 72 82 C54 56, 64 30, 90 22 Z' fill='%23FCFBF8'/%3E%3Cpath d='M90 46 L90 76' stroke='%23D5CCB9' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M90 130 C114 118, 138 122, 150 138 C130 144, 108 140, 90 130 Z' fill='%23F7F3EB'/%3E%3Cpath d='M90 130 C66 118, 42 122, 30 138 C50 144, 72 140, 90 130 Z' fill='%23F7F3EB'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: cover, 180px 180px;
+            box-shadow: 0 20px 45px -12px rgba(70, 59, 45, 0.25), inset 0 -2px 8px rgba(197, 160, 89, 0.25);
+            border-bottom: 2px solid rgba(197, 160, 89, 0.45);
+            transition: transform 1.15s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.9s ease;
+            transform-origin: top center;
+        }
+
+        /* Lacre de Cera Dourado Orgânico com Buquê de Lavanda e Laço (Fiel à imagem 17.07.45) */
+        .gold-wax-seal-btn {
+            width: 136px;
+            height: 144px;
+            border-radius: 52% 48% 50% 50% / 48% 52% 48% 52%;
+            background: 
+                radial-gradient(circle at 32% 28%, rgba(255, 245, 200, 0.65) 0%, transparent 45%),
+                radial-gradient(circle at 70% 75%, rgba(120, 86, 24, 0.55) 0%, transparent 55%),
+                linear-gradient(145deg, #E2BE6F 0%, #C69C43 45%, #A67C28 85%, #8D651B 100%);
+            box-shadow: 
+                0 16px 32px rgba(70, 54, 24, 0.35),
+                0 6px 14px rgba(120, 91, 35, 0.25),
+                inset 0 4px 8px rgba(255, 244, 196, 0.8),
+                inset 0 -6px 12px rgba(102, 72, 18, 0.75);
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s ease;
+            animation: goldSealFloat 3.2s infinite ease-in-out;
+        }
+
+        .gold-wax-seal-btn:hover {
+            transform: scale(1.06);
+            box-shadow: 
+                0 22px 40px rgba(70, 54, 24, 0.42),
+                0 0 24px rgba(212, 175, 55, 0.45),
+                inset 0 4px 8px rgba(255, 244, 196, 0.9),
+                inset 0 -6px 12px rgba(102, 72, 18, 0.75);
+        }
+
+        .gold-wax-seal-btn:active {
+            transform: scale(0.96);
+        }
+
+        /* Borda orgânica em relevo e miolo texturizado do lacre dourado */
+        .gold-wax-seal-inner {
+            position: absolute;
+            inset: 13px;
+            border-radius: 50% 50% 48% 52% / 52% 48% 52% 48%;
+            border: 3px solid rgba(243, 217, 148, 0.55);
+            box-shadow: 
+                inset 0 3px 7px rgba(96, 67, 16, 0.65),
+                0 2px 4px rgba(255, 242, 190, 0.65);
+            background: 
+                radial-gradient(circle at 38% 32%, #D8B25E 0%, #BD9138 60%, #9E7422 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        /* Brilho sutil passando sobre o lacre dourado */
+        .gold-wax-seal-inner::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -75%;
+            width: 50%;
+            height: 200%;
+            background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255, 250, 224, 0.42) 50%, rgba(255,255,255,0) 100%);
+            transform: rotate(25deg);
+            animation: shimmerSweep 4.5s infinite ease-in-out;
+            pointer-events: none;
+        }
+
+        @keyframes goldSealFloat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.035); }
+        }
+
+        @keyframes shimmerSweep {
+            0%, 60% { left: -75%; }
+            100% { left: 145%; }
+        }
+
+        /* Transição de abertura do envelope */
+        .envelope-overlay {
+            transition: opacity 0.9s ease, visibility 0.9s ease;
+        }
+
+        .envelope-overlay.opened {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .envelope-overlay.opened .envelope-flap-offwhite {
+            transform: translateY(-45%) scaleY(0.85);
+            opacity: 0;
+        }
+
+        .envelope-overlay.opened .envelope-bottom {
+            transform: translateY(35%);
+            opacity: 0;
+        }
+
+        .envelope-bottom {
+            transition: transform 1.1s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.9s ease;
+        }
+
+        /* Moldura em arco dourada para a foto oficial da formanda */
+        .arch-photo-frame {
+            border-radius: 190px 190px 24px 24px;
+            box-shadow: 0 22px 48px -12px rgba(70, 59, 45, 0.25);
+        }
+
+        /* Animação suave de revelação */
+        .fade-up-element {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.85s ease-out, transform 0.85s ease-out;
+        }
+
+        .fade-up-element.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-white">
+
+    <!-- ===================================================================== -->
+    <!-- 1. CAPA INTERATIVA DO ENVELOPE (OFF-WHITE EM RELEVO + LACRE DOURADO)   -->
+    <!-- ===================================================================== -->
+    <div id="envelope-cover" class="envelope-overlay fixed inset-0 z-50 flex flex-col justify-between embossed-offwhite-bg overflow-hidden select-none">
+        
+        <!-- Moldura interna dourada fina em toda a capa -->
+        <div class="pointer-events-none fixed inset-3 sm:inset-5 border border-gold-500/40 rounded-3xl z-40"></div>
+
+        <!-- Aba Superior do Envelope Off-White com Relevo Floral -->
+        <div class="envelope-flap-offwhite relative w-full h-[57vh] min-h-[365px] flex flex-col items-center justify-center px-6 pt-6 pb-16 text-center z-20 rounded-b-[48px] sm:rounded-b-[72px]">
+            
+            <!-- Frase introdutória em serif itálico -->
+            <p class="font-serif italic text-bronze-800 text-base sm:text-xl md:text-2xl tracking-wide max-w-md mb-4 sm:mb-6">
+                Com alegria, convidamos você para celebrar esta grande conquista.
+            </p>
+
+            <!-- Nome da Formanda em Caligrafia Dourada Metálica -->
+            <div class="space-y-1 max-w-xl mx-auto">
+                <h1 class="font-script gold-foil-text text-5xl sm:text-6xl md:text-7xl leading-tight font-normal px-2 py-1">
+                    Drª Kívia Alencar
+                </h1>
+            </div>
+
+            <!-- Subtítulo Curso & Turma 2026.2 -->
+            <div class="mt-3 sm:mt-4 flex items-center justify-center gap-3">
+                <span class="h-[1px] w-8 sm:w-12 bg-gold-500/70"></span>
+                <span class="font-serif italic uppercase tracking-[0.25em] text-gold-600 text-xs sm:text-sm font-semibold">
+                    Odontologia • Turma 2026.2
+                </span>
+                <span class="h-[1px] w-8 sm:w-12 bg-gold-500/70"></span>
+            </div>
+        </div>
+
+        <!-- Lacre de Cera Dourado com Buquê de Lavanda/Trigo e Laço (Fiel à imagem enviada) -->
+        <div class="relative z-30 -mt-[72px] flex flex-col items-center justify-center">
+            <button 
+                id="open-seal-btn" 
+                type="button"
+                aria-label="Toque no lacre dourado para abrir o convite de Drª Kívia Alencar"
+                class="gold-wax-seal-btn group focus:outline-none focus:ring-4 focus:ring-gold-400/50"
+            >
+                <div class="gold-wax-seal-inner">
+                    <!-- Ilustração em Alto-Relevo Dourado: 4 Ramos de Lavanda/Trigo Amarrados com Laço -->
+                    <svg class="w-24 h-24 drop-shadow-[0_2px_2px_rgba(92,62,12,0.65)] transition-transform duration-500 group-hover:scale-105" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="goldRelief" x1="20" y1="15" x2="100" y2="105" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#F7E29C"/>
+                                <stop offset="45%" stop-color="#D4AC4E"/>
+                                <stop offset="100%" stop-color="#9A6E1C"/>
+                            </linearGradient>
+                        </defs>
+
+                        <!-- Caule 1 (Esquerda externa) -->
+                        <path d="M56 76 C50 62, 43 48, 37 35" stroke="url(#goldRelief)" stroke-width="2.4" stroke-linecap="round"/>
+                        <!-- Espigas ramo 1 -->
+                        <g fill="url(#goldRelief)" stroke="#8A6116" stroke-width="0.6">
+                            <ellipse cx="36" cy="33" rx="2.2" ry="3.8" transform="rotate(-22 36 33)"/>
+                            <ellipse cx="35" cy="40" rx="2.1" ry="3.6" transform="rotate(-55 35 40)"/>
+                            <ellipse cx="42" cy="37" rx="2.1" ry="3.6" transform="rotate(15 42 37)"/>
+                            <ellipse cx="39" cy="46" rx="2.1" ry="3.6" transform="rotate(-55 39 46)"/>
+                            <ellipse cx="46" cy="43" rx="2.1" ry="3.6" transform="rotate(15 46 43)"/>
+                            <ellipse cx="43" cy="52" rx="2.1" ry="3.6" transform="rotate(-55 43 52)"/>
+                            <ellipse cx="50" cy="49" rx="2.1" ry="3.6" transform="rotate(15 50 49)"/>
+                        </g>
+
+                        <!-- Caule 2 (Centro-esquerda) -->
+                        <path d="M58 76 C55 60, 52 44, 50 30" stroke="url(#goldRelief)" stroke-width="2.4" stroke-linecap="round"/>
+                        <!-- Espigas ramo 2 -->
+                        <g fill="url(#goldRelief)" stroke="#8A6116" stroke-width="0.6">
+                            <ellipse cx="50" cy="28" rx="2.2" ry="3.8" transform="rotate(-10 50 28)"/>
+                            <ellipse cx="47" cy="35" rx="2.1" ry="3.6" transform="rotate(-45 47 35)"/>
+                            <ellipse cx="54" cy="34" rx="2.1" ry="3.6" transform="rotate(25 54 34)"/>
+                            <ellipse cx="49" cy="42" rx="2.1" ry="3.6" transform="rotate(-45 49 42)"/>
+                            <ellipse cx="56" cy="41" rx="2.1" ry="3.6" transform="rotate(25 56 41)"/>
+                            <ellipse cx="51" cy="49" rx="2.1" ry="3.6" transform="rotate(-45 51 49)"/>
+                            <ellipse cx="58" cy="48" rx="2.1" ry="3.6" transform="rotate(25 58 48)"/>
+                        </g>
+
+                        <!-- Caule 3 (Centro-direita mais alto) -->
+                        <path d="M60 76 C62 56, 66 36, 72 18" stroke="url(#goldRelief)" stroke-width="2.5" stroke-linecap="round"/>
+                        <!-- Espigas ramo 3 -->
+                        <g fill="url(#goldRelief)" stroke="#8A6116" stroke-width="0.6">
+                            <ellipse cx="73" cy="16" rx="2.3" ry="4" transform="rotate(18 73 16)"/>
+                            <ellipse cx="67" cy="22" rx="2.2" ry="3.8" transform="rotate(-25 67 22)"/>
+                            <ellipse cx="75" cy="24" rx="2.2" ry="3.8" transform="rotate(48 75 24)"/>
+                            <ellipse cx="65" cy="29" rx="2.2" ry="3.8" transform="rotate(-25 65 29)"/>
+                            <ellipse cx="73" cy="31" rx="2.2" ry="3.8" transform="rotate(48 73 31)"/>
+                            <ellipse cx="63" cy="36" rx="2.2" ry="3.8" transform="rotate(-25 63 36)"/>
+                            <ellipse cx="71" cy="38" rx="2.2" ry="3.8" transform="rotate(48 71 38)"/>
+                            <ellipse cx="61" cy="43" rx="2.2" ry="3.8" transform="rotate(-25 61 43)"/>
+                            <ellipse cx="69" cy="45" rx="2.2" ry="3.8" transform="rotate(48 69 45)"/>
+                        </g>
+
+                        <!-- Caule 4 (Direita) -->
+                        <path d="M62 76 C67 62, 74 46, 82 32" stroke="url(#goldRelief)" stroke-width="2.4" stroke-linecap="round"/>
+                        <!-- Espigas ramo 4 -->
+                        <g fill="url(#goldRelief)" stroke="#8A6116" stroke-width="0.6">
+                            <ellipse cx="83" cy="30" rx="2.2" ry="3.8" transform="rotate(28 83 30)"/>
+                            <ellipse cx="76" cy="35" rx="2.1" ry="3.6" transform="rotate(-15 76 35)"/>
+                            <ellipse cx="84" cy="38" rx="2.1" ry="3.6" transform="rotate(55 84 38)"/>
+                            <ellipse cx="73" cy="42" rx="2.1" ry="3.6" transform="rotate(-15 73 42)"/>
+                            <ellipse cx="81" cy="45" rx="2.1" ry="3.6" transform="rotate(55 81 45)"/>
+                            <ellipse cx="70" cy="49" rx="2.1" ry="3.6" transform="rotate(-15 70 49)"/>
+                            <ellipse cx="78" cy="52" rx="2.1" ry="3.6" transform="rotate(55 78 52)"/>
+                        </g>
+
+                        <!-- Bases inferiores dos caules abaixo do laço -->
+                        <path d="M57 80 L53 97 M59 80 L58 99 M61 80 L63 99 M63 80 L67 96" stroke="url(#goldRelief)" stroke-width="2.2" stroke-linecap="round"/>
+
+                        <!-- Laço de Fita em Relevo -->
+                        <g stroke="#8A6116" stroke-width="0.7">
+                            <!-- Alça esquerda do laço -->
+                            <path d="M58 77 C48 70, 42 78, 50 82 C54 83, 57 80, 58 78 Z" fill="url(#goldRelief)"/>
+                            <!-- Alça direita do laço -->
+                            <path d="M62 77 C72 70, 78 78, 70 82 C66 83, 63 80, 62 78 Z" fill="url(#goldRelief)"/>
+                            <!-- Pontas soltas da fita -->
+                            <path d="M58 79 C52 86, 46 92, 41 95" fill="none" stroke="url(#goldRelief)" stroke-width="2.4" stroke-linecap="round"/>
+                            <path d="M62 79 C68 85, 76 89, 84 91" fill="none" stroke="url(#goldRelief)" stroke-width="2.4" stroke-linecap="round"/>
+                            <!-- Nó central do laço -->
+                            <rect x="57" y="75" width="6" height="5" rx="2" fill="url(#goldRelief)"/>
+                        </g>
+                    </svg>
+                </div>
+            </button>
+        </div>
+
+        <!-- Base Inferior do Envelope com Instrução de Toque -->
+        <div class="envelope-bottom flex-1 flex flex-col items-center justify-end pb-10 sm:pb-12 px-6 text-center z-10">
+            <button 
+                type="button" 
+                onclick="openInvitation()"
+                class="font-serif italic text-bronze-800 hover:text-gold-600 text-lg sm:text-xl tracking-wide transition-colors cursor-pointer"
+            >
+                Toque no lacre para abrir o convite...
+            </button>
+        </div>
+    </div>
+
+
+    <!-- ===================================================================== -->
+    <!-- 2. CONTEÚDO INTERNO DO CONVITE (OFF-WHITE & DOURADO METÁLICO)         -->
+    <!-- ===================================================================== -->
+    <main id="invitation-content" class="min-h-screen cream-paper-texture text-bronze-900 transition-opacity duration-700">
+        
+        <!-- Barra de Navegação Superior Minimalista -->
+        <header class="sticky top-0 z-40 bg-cream-100/90 backdrop-blur-md border-b border-gold-500/20">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+                <a href="#inicio" class="flex items-center gap-2.5 group">
+                    <span class="w-9 h-9 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 text-white flex items-center justify-center font-serif italic text-base border border-gold-200 shadow-sm">
+                        KA
+                    </span>
+                    <span class="font-serif italic text-bronze-900 text-lg hidden sm:inline">
+                        Drª Kívia Alencar
+                    </span>
+                </a>
+
+                <nav class="flex items-center gap-4 sm:gap-7 text-sm sm:text-base font-serif italic">
+                    <a href="#mensagem" class="text-bronze-800 hover:text-gold-600 transition-colors">Mensagem</a>
+                    <a href="#programacao" class="text-bronze-800 hover:text-gold-600 transition-colors">Programação</a>
+                    <a href="#confirmacao" class="px-4 py-1.5 rounded-full bg-gradient-to-r from-gold-500 to-gold-600 text-white hover:from-gold-400 hover:to-gold-500 transition-all shadow-sm border border-gold-300/60">
+                        Confirmar Presença
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Seção Hero: Foto Oficial de Jaleco + Identidade Off-White & Dourado -->
+        <section id="inicio" class="relative pt-10 pb-16 sm:pt-16 sm:pb-24 px-4 sm:px-6 overflow-hidden">
+            <!-- Faixa decorativa superior em papel off-white com relevo botânico -->
+            <div class="absolute top-0 inset-x-0 h-48 sm:h-60 embossed-offwhite-bg pointer-events-none border-b border-gold-500/15">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-cream-100/40 to-cream-100"></div>
+            </div>
+
+            <div class="relative z-10 max-w-4xl mx-auto flex flex-col items-center text-center">
+                
+                <!-- Título Superior -->
+                <div class="mb-6 sm:mb-8 fade-up-element">
+                    <span class="inline-block px-5 py-1 rounded-full bg-cream-50/95 text-gold-600 border border-gold-400/50 font-serif italic text-sm sm:text-base tracking-widest uppercase shadow-sm">
+                        Formatura em Odontologia
+                    </span>
+                </div>
+
+                <!-- Moldura em Arco Dourada com a Foto da Formanda (WhatsApp Image 2026-12-16 at 17.08.03.jpeg) -->
+                <div class="relative mb-8 sm:mb-10 fade-up-element">
+                    <div class="p-2 sm:p-2.5 bg-gradient-to-b from-gold-300 via-gold-500 to-gold-600 arch-photo-frame shadow-xl">
+                        <div class="relative w-64 h-80 sm:w-80 sm:h-[430px] overflow-hidden arch-photo-frame bg-cream-200">
+                            <img 
+                                src="WhatsApp Image 2026-12-16 at 17.08.03.jpeg" 
+                                alt="Drª Kívia Alencar - Cirurgiã-Dentista"
+                                class="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105"
+                                onerror="this.onerror=null; this.src='https://placehold.co/600x800/F4EFE6/9E7B36?text=Dra.+Kivia+Alencar';"
+                            />
+                        </div>
+                    </div>
+
+                    <!-- Selo Dourado no Canto Inferior da Foto -->
+                    <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-gold-600 via-gold-500 to-gold-600 text-white px-6 py-1.5 rounded-full border border-gold-200 shadow-lg whitespace-nowrap">
+                        <span class="font-serif italic text-sm sm:text-base tracking-wider">
+                            Cirurgiã-Dentista • Turma 2026.2
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Nome Completo em Caligrafia Dourada -->
+                <div class="mt-4 max-w-2xl mx-auto fade-up-element">
+                    <h1 class="font-script gold-foil-text text-5xl sm:text-6xl md:text-7xl leading-tight mb-2 py-1">
+                        Drª Kívia Alencar
+                    </h1>
+                    <div class="flex items-center justify-center gap-3 my-3">
+                        <span class="h-[1px] w-12 sm:w-20 bg-gold-500/40"></span>
+                        <svg class="w-5 h-5 text-gold-500" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L14.8 8.8L22 9.5L16.5 14.2L18.2 21.3L12 17.5L5.8 21.3L7.5 14.2L2 9.5L9.2 8.8L12 2Z"/>
+                        </svg>
+                        <span class="h-[1px] w-12 sm:w-20 bg-gold-500/40"></span>
+                    </div>
+                    <p class="font-serif italic text-bronze-700 text-xl sm:text-2xl leading-relaxed mt-3 px-2">
+                        “A ciência me deu o conhecimento, a fé me sustentou em cada passo e o amor pela profissão transformou um grande sonho em realidade.”
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Agradecimento Exclusivo da Drª Kívia Alencar -->
+        <section id="mensagem" class="py-12 sm:py-16 px-4 sm:px-6">
+            <div class="max-w-3xl mx-auto bg-cream-50 rounded-3xl p-7 sm:p-12 border border-gold-500/25 shadow-[0_14px_38px_-12px_rgba(158,123,54,0.15)] text-center fade-up-element relative overflow-hidden">
+                <!-- Detalhes dourados nos cantos -->
+                <div class="absolute top-3 left-3 w-6 h-6 border-t-2 border-l-2 border-gold-400/50 rounded-tl-xl"></div>
+                <div class="absolute top-3 right-3 w-6 h-6 border-t-2 border-r-2 border-gold-400/50 rounded-tr-xl"></div>
+                <div class="absolute bottom-3 left-3 w-6 h-6 border-b-2 border-l-2 border-gold-400/50 rounded-bl-xl"></div>
+                <div class="absolute bottom-3 right-3 w-6 h-6 border-b-2 border-r-2 border-gold-400/50 rounded-br-xl"></div>
+
+                <span class="font-serif italic text-gold-600 text-lg sm:text-xl block mb-2">
+                    Gratidão que transborda
+                </span>
+                <h2 class="font-script gold-foil-text text-4xl sm:text-5xl mb-6 py-1">
+                    A Jornada Até Aqui
+                </h2>
+                <p class="font-serif text-bronze-900 text-lg sm:text-xl leading-relaxed mb-5">
+                    Hoje olho para trás com o coração cheio de paz e gratidão. Cada madrugada de estudo, cada atendimento clínico e cada sorriso devolvido me ensinaram que a Odontologia vai muito além da técnica: é um ministério de cuidado, empatia e transformação de vidas.
+                </p>
+                <p class="font-serif text-bronze-900 text-lg sm:text-xl leading-relaxed mb-6">
+                    Agradeço primeiramente a Deus, que foi meu refúgio e fortaleza em todos os dias, à minha família por ser meu alicerce inabalável, e aos amigos e mestres que caminharam ao meu lado tornando esta conquista possível.
+                </p>
+                <p class="font-serif italic text-gold-600 text-xl font-medium">
+                    Sua presença tornará este capítulo ainda mais especial!
+                </p>
+            </div>
+        </section>
+
+        <!-- Seção Programação: Missa, Colação e Recepção no Bêra D'água Orla -->
+        <section id="programacao" class="py-12 sm:py-20 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12 fade-up-element">
+                    <span class="font-serif italic uppercase tracking-[0.22em] text-gold-600 text-xs sm:text-sm font-semibold">
+                        Programação Oficial
+                    </span>
+                    <h2 class="font-script gold-foil-text text-4xl sm:text-6xl mt-1 py-1">
+                        Cerimônias &amp; Recepção
+                    </h2>
+                    <p class="font-serif italic text-bronze-700 text-lg sm:text-xl mt-2">
+                        Acompanhe os momentos preparados para celebrarmos juntos
+                    </p>
+                </div>
+
+                <!-- Grid de 3 Eventos -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                    
+                    <!-- Card 1: Missa em Ação de Graças -->
+                    <div class="bg-cream-50 rounded-3xl p-7 border border-gold-500/25 shadow-md hover:shadow-xl transition-all flex flex-col justify-between text-center fade-up-element">
+                        <div>
+                            <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-cream-200 text-gold-600 flex items-center justify-center border border-gold-400/40">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c1.5 2 2.5 3.5 2.5 5a2.5 2.5 0 11-5 0c0-1.5 1-3 2.5-5zM9 12h6v9H9v-9z"/>
+                                </svg>
+                            </div>
+                            <span class="inline-block px-3 py-0.5 rounded-full bg-cream-200 text-gold-600 text-xs font-sans uppercase tracking-widest mb-2">
+                                Celebração de Fé
+                            </span>
+                            <h3 class="font-script gold-foil-text text-4xl mb-2 py-0.5">
+                                Missa em Ação de Graças
+                            </h3>
+                            <p class="font-serif italic text-gold-600 text-lg font-semibold mb-3">
+                                Data e Horário a confirmar
+                            </p>
+                            <div class="h-[1px] w-16 bg-gold-500/25 mx-auto mb-3"></div>
+                            <p class="font-serif text-bronze-900 text-lg font-semibold">
+                                Igreja Matriz / Santuário
+                            </p>
+                            <p class="font-serif italic text-bronze-700 text-base mt-1">
+                                Momento de agradecimento a Deus pela conclusão do curso de Odontologia.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-500/15">
+                            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 text-sm font-sans font-medium text-gold-600 hover:text-gold-700 transition-colors">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                Ver localização no mapa
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Colação de Grau -->
+                    <div class="bg-cream-50 rounded-3xl p-7 border border-gold-500/25 shadow-md hover:shadow-xl transition-all flex flex-col justify-between text-center fade-up-element">
+                        <div>
+                            <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-cream-200 text-gold-600 flex items-center justify-center border border-gold-400/40">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+                                </svg>
+                            </div>
+                            <span class="inline-block px-3 py-0.5 rounded-full bg-cream-200 text-gold-600 text-xs font-sans uppercase tracking-widest mb-2">
+                                Solenidade Oficial
+                            </span>
+                            <h3 class="font-script gold-foil-text text-4xl mb-2 py-0.5">
+                                Colação de Grau
+                            </h3>
+                            <p class="font-serif italic text-gold-600 text-lg font-semibold mb-3">
+                                Data e Horário a confirmar
+                            </p>
+                            <div class="h-[1px] w-16 bg-gold-500/25 mx-auto mb-3"></div>
+                            <p class="font-serif text-bronze-900 text-lg font-semibold">
+                                Auditório Principal
+                            </p>
+                            <p class="font-serif italic text-bronze-700 text-base mt-1">
+                                Outorga oficial do grau de Cirurgiã-Dentista à Drª Kívia Alencar.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-500/15">
+                            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 text-sm font-sans font-medium text-gold-600 hover:text-gold-700 transition-colors">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                Ver localização no mapa
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Recepção no Bêra D'água Orla (Destaque Dourado e Off-White em Relevo) -->
+                    <div class="embossed-offwhite-bg rounded-3xl p-7 border-2 border-gold-400/70 shadow-xl flex flex-col justify-between text-center fade-up-element relative">
+                        <div>
+                            <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 text-white flex items-center justify-center border border-gold-200 shadow-sm">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <span class="inline-block px-3 py-0.5 rounded-full bg-gold-500/15 text-gold-700 text-xs font-sans uppercase tracking-widest mb-2 font-semibold">
+                                Comemoração
+                            </span>
+                            <h3 class="font-script gold-foil-text text-4xl mb-2 py-0.5">
+                                Recepção
+                            </h3>
+                            <p class="font-serif italic text-gold-700 text-lg font-semibold mb-3">
+                                Logo após a Colação de Grau
+                            </p>
+                            <div class="h-[1px] w-16 bg-gold-500/40 mx-auto mb-3"></div>
+                            <p class="font-serif text-bronze-950 text-lg font-bold leading-snug">
+                                Bêra D'água Orla - Bar e Restaurante
+                            </p>
+                            <p class="font-serif italic text-bronze-800 text-base mt-1">
+                                Orla II - Centro, Petrolina - PE, 56300-000
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-500/25">
+                            <a 
+                                href="https://www.google.com/maps/search/?api=1&query=B%C3%AAra+D'%C3%A1gua+Orla+-+Bar+e+Restaurante+-+Orla+II+-+Centro,+Petrolina+-+PE,+56300-000" 
+                                target="_blank" 
+                                rel="noopener noreferrer" 
+                                class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-gold-500 to-gold-600 text-white hover:from-gold-400 hover:to-gold-500 text-sm font-sans font-medium shadow-sm transition-all"
+                            >
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                Abrir no Google Maps
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 3. SEÇÃO DE CONFIRMAÇÃO DE PRESENÇA (#confirmacao)                    -->
+        <!-- ===================================================================== -->
+        <section id="confirmacao" class="py-14 sm:py-24 px-4 sm:px-6 relative">
+            <div class="max-w-2xl mx-auto">
+                <div class="bg-gradient-to-br from-gold-300 via-gold-500 to-gold-600 rounded-[36px] p-1 sm:p-1.5 shadow-2xl fade-up-element">
+                    <div class="bg-cream-50 rounded-[32px] p-6 sm:p-12">
+                        
+                        <div class="text-center mb-8">
+                            <span class="font-serif italic uppercase tracking-[0.22em] text-gold-600 text-xs sm:text-sm font-semibold">
+                                R.S.V.P.
+                            </span>
+                            <h2 class="font-script gold-foil-text text-4xl sm:text-6xl mt-1 py-1">
+                                Confirmação de Presença
+                            </h2>
+                            <p class="font-serif italic text-bronze-700 text-lg sm:text-xl mt-2">
+                                Confirme sua presença via WhatsApp e deixe um recado carinhoso para a Drª Kívia Alencar.
+                            </p>
+                        </div>
+
+                        <!-- Formulário de Confirmação com Envio Direto para +55 87 9198-4573 -->
+                        <form id="rsvp-form" class="space-y-5 font-serif">
+                            <div>
+                                <label for="guest-name" class="block text-bronze-900 text-lg font-medium mb-1.5">
+                                    Seu Nome Completo *
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="guest-name" 
+                                    required
+                                    placeholder="Digite seu nome e sobrenome"
+                                    class="w-full px-4 py-3 rounded-2xl bg-cream-100 border border-gold-500/30 text-bronze-950 text-lg focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/25 transition-all"
+                                >
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="attendance" class="block text-bronze-900 text-lg font-medium mb-1.5">
+                                        Em quais momentos estará conosco? *
+                                    </label>
+                                    <select 
+                                        id="attendance" 
+                                        required
+                                        class="w-full px-4 py-3 rounded-2xl bg-cream-100 border border-gold-500/30 text-bronze-950 text-lg focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/25 transition-all"
+                                    >
+                                        <option value="todos">Todos (Missa, Colação e Recepção)</option>
+                                        <option value="recepcao">Recepção no Bêra D'água Orla</option>
+                                        <option value="missa_colacao">Missa e Colação de Grau</option>
+                                        <option value="colacao">Apenas Colação de Grau</option>
+                                        <option value="missa">Apenas Missa em Ação de Graças</option>
+                                        <option value="nao">Infelizmente não poderei ir</option>
+                                    </select>
+                                </div>
+
+                                <div id="guests-count-wrapper">
+                                    <label for="guests-count" class="block text-bronze-900 text-lg font-medium mb-1.5">
+                                        Total de Pessoas (incluindo você)
+                                    </label>
+                                    <select 
+                                        id="guests-count" 
+                                        class="w-full px-4 py-3 rounded-2xl bg-cream-100 border border-gold-500/30 text-bronze-950 text-lg focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/25 transition-all"
+                                    >
+                                        <option value="1">1 pessoa (Apenas eu)</option>
+                                        <option value="2">2 pessoas</option>
+                                        <option value="3">3 pessoas</option>
+                                        <option value="4">4 pessoas</option>
+                                        <option value="5">5 pessoas</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="guest-message" class="block text-bronze-900 text-lg font-medium mb-1.5">
+                                    Mensagem de Carinho para a Formanda
+                                </label>
+                                <textarea 
+                                    id="guest-message" 
+                                    rows="3"
+                                    placeholder="Escreva aqui seus votos de sucesso para a Drª Kívia Alencar..."
+                                    class="w-full px-4 py-3 rounded-2xl bg-cream-100 border border-gold-500/30 text-bronze-950 text-lg focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/25 transition-all resize-none"
+                                ></textarea>
+                            </div>
+
+                            <button 
+                                type="submit"
+                                class="w-full py-3.5 px-6 rounded-full bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-white font-serif italic text-xl tracking-wide shadow-lg hover:shadow-xl border border-gold-200/70 transition-all transform active:scale-[0.99] cursor-pointer flex items-center justify-center gap-2.5"
+                            >
+                                <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                                </svg>
+                                Confirmar Presença via WhatsApp
+                            </button>
+
+                            <!-- Link Direto para o WhatsApp +55 87 9198-4573 -->
+                            <div class="text-center pt-1">
+                                <a 
+                                    href="https://wa.me/558791984573?text=Ol%C3%A1!%20Gostaria%20de%20confirmar%20minha%20presen%C3%A7a%20na%20formatura%20da%20Dr%C2%AA%20K%C3%ADvia%20Alencar." 
+                                    target="_blank" 
+                                    rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-center gap-1.5 font-serif italic text-bronze-700 hover:text-gold-600 text-base transition-colors"
+                                >
+                                    <span>Ou envie direto pelo WhatsApp:</span>
+                                    <span class="underline decoration-gold-500/70 font-semibold text-gold-600">+55 (87) 9198-4573</span>
+                                </a>
+                            </div>
+                        </form>
+
+                        <!-- Caixa de Feedback após envio -->
+                        <div id="rsvp-feedback" class="hidden mt-6 p-5 rounded-2xl bg-cream-200/80 border border-gold-500/35 text-center space-y-3">
+                            <p id="rsvp-feedback-text" class="font-serif italic text-bronze-900 text-lg sm:text-xl font-medium"></p>
+                            <a 
+                                id="rsvp-whatsapp-retry" 
+                                href="https://wa.me/558791984573" 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2 px-5 py-2 rounded-full bg-gold-500 text-white hover:bg-gold-600 font-serif italic text-base transition-colors shadow-sm"
+                            >
+                                Abrir conversa no WhatsApp novamente
+                            </a>
+                        </div>
+
+                        <!-- Mural de Recados Recebidos -->
+                        <div id="messages-wall-container" class="mt-10 pt-8 border-t border-gold-500/20">
+                            <h3 class="font-serif italic text-gold-600 text-xl text-center mb-4">
+                                Mensagens de Carinho
+                            </h3>
+                            <div id="messages-list" class="space-y-3 max-h-60 overflow-y-auto pr-1">
+                                <div class="p-4 rounded-2xl bg-cream-100 border border-gold-500/20">
+                                    <div class="flex items-center justify-between mb-1">
+                                        <span class="font-serif font-semibold text-bronze-900 text-base">Família &amp; Amigos</span>
+                                        <span class="text-xs font-sans text-gold-700 bg-gold-400/20 px-2.5 py-0.5 rounded-full">Presença Confirmada</span>
+                                    </div>
+                                    <p class="font-serif italic text-bronze-800 text-base">
+                                        “Parabéns por essa conquista brilhante, Drª Kívia Alencar! Que Deus abençoe grandemente a sua carreira na Odontologia.”
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rodapé Elegante Off-White & Dourado -->
+        <footer class="embossed-offwhite-bg text-bronze-900 py-12 px-4 text-center border-t border-gold-500/25">
+            <div class="max-w-xl mx-auto flex flex-col items-center">
+                <div class="w-16 h-16 rounded-full border border-gold-500/60 flex items-center justify-center mb-4 bg-cream-50 shadow-sm">
+                    <span class="font-script text-3xl gold-foil-text">KA</span>
+                </div>
+                <h3 class="font-script text-4xl sm:text-5xl gold-foil-text mb-1 py-0.5">
+                    Drª Kívia Alencar
+                </h3>
+                <p class="font-serif italic text-gold-600 tracking-widest uppercase text-xs sm:text-sm font-semibold mb-6">
+                    Odontologia • Turma 2026.2
+                </p>
+
+                <button 
+                    type="button" 
+                    onclick="closeInvitation()"
+                    class="px-5 py-2 rounded-full border border-gold-500/40 bg-cream-50/80 hover:border-gold-500 text-bronze-800 hover:text-gold-600 font-serif italic text-base transition-colors cursor-pointer shadow-sm"
+                >
+                    Fechar envelope e rever o lacre
+                </button>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- LÓGICA INTERATIVA (ABERTURA DO LACRE, ÂNCORA #confirmacao E WHATSAPP) -->
+    <!-- ===================================================================== -->
+    <script>
+        const envelopeCover = document.getElementById('envelope-cover');
+        const openSealBtn = document.getElementById('open-seal-btn');
+        const rsvpForm = document.getElementById('rsvp-form');
+        const attendanceSelect = document.getElementById('attendance');
+        const guestsCountWrapper = document.getElementById('guests-count-wrapper');
+        const rsvpFeedback = document.getElementById('rsvp-feedback');
+        const rsvpFeedbackText = document.getElementById('rsvp-feedback-text');
+        const messagesList = document.getElementById('messages-list');
+
+        // Abre o convite ao tocar no lacre dourado
+        function openInvitation(scrollToTarget = null) {
+            envelopeCover.classList.add('opened');
+            document.body.style.overflow = 'auto';
+
+            setTimeout(() => {
+                triggerFadeUpAnimations();
+                if (scrollToTarget) {
+                    const targetEl = document.querySelector(scrollToTarget);
+                    if (targetEl) {
+                        targetEl.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            }, 350);
+        }
+
+        // Fecha o envelope para rever o lacre
+        function closeInvitation() {
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            envelopeCover.classList.remove('opened');
+            document.body.style.overflow = 'hidden';
+        }
+
+        openSealBtn.addEventListener('click', () => openInvitation());
+
+        // Controla exibição do número de acompanhantes
+        attendanceSelect.addEventListener('change', () => {
+            if (attendanceSelect.value === 'nao') {
+                guestsCountWrapper.style.opacity = '0.45';
+                guestsCountWrapper.style.pointerEvents = 'none';
+            } else {
+                guestsCountWrapper.style.opacity = '1';
+                guestsCountWrapper.style.pointerEvents = 'auto';
+            }
+        });
+
+        // Submissão do formulário + envio direto para WhatsApp (+55 87 9198-4573)
+        rsvpForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('guest-name').value.trim();
+            const attendance = attendanceSelect.value;
+            const count = document.getElementById('guests-count').value;
+            const message = document.getElementById('guest-message').value.trim();
+
+            if (!name) return;
+
+            const isGoing = attendance !== 'nao';
+            const eventLabels = {
+                todos: 'Missa, Colação e Recepção no Bêra D\'água Orla',
+                recepcao: 'Recepção no Bêra D\'água Orla',
+                missa_colacao: 'Missa e Colação de Grau',
+                colacao: 'Colação de Grau',
+                missa: 'Missa em Ação de Graças'
+            };
+
+            const feedbackMsg = isGoing
+                ? `Obrigada, ${name}! Sua presença (${count} ${count === '1' ? 'pessoa' : 'pessoas'} — ${eventLabels[attendance]}) foi registrada e estamos abrindo o WhatsApp para confirmar.`
+                : `Obrigada pelo carinho, ${name}! Estamos abrindo o WhatsApp para enviar sua mensagem à Drª Kívia Alencar.`;
+
+            rsvpFeedbackText.textContent = feedbackMsg;
+            rsvpFeedback.classList.remove('hidden');
+
+            // Monta a mensagem formatada para o WhatsApp (558791984573)
+            const peopleText = `${count} ${count === '1' ? 'pessoa' : 'pessoas'}`;
+            let whatsappText = `Olá! Gostaria de confirmar presença na formatura em Odontologia da *Drª Kívia Alencar* (Turma 2026.2).\n\n`;
+            whatsappText += `*Nome:* ${name}\n`;
+            if (isGoing) {
+                whatsappText += `*Presença:* Sim (${eventLabels[attendance]})\n`;
+                whatsappText += `*Total de pessoas:* ${peopleText}\n`;
+            } else {
+                whatsappText += `*Presença:* Infelizmente não poderei comparecer\n`;
+            }
+            if (message) {
+                whatsappText += `\n*Recado para a formanda:*\n"${message}"`;
+            }
+
+            const whatsappUrl = `https://wa.me/558791984573?text=${encodeURIComponent(whatsappText)}`;
+            const retryLink = document.getElementById('rsvp-whatsapp-retry');
+            if (retryLink) {
+                retryLink.href = whatsappUrl;
+            }
+
+            const entry = {
+                name,
+                isGoing,
+                eventBadge: isGoing ? eventLabels[attendance] : 'Mensagem Enviada',
+                message: message || (isGoing ? `Presença confirmada (${eventLabels[attendance]}) para celebrar esse grande dia!` : 'Enviando muitos votos de sucesso!')
+            };
+
+            saveMessage(entry);
+            renderMessageCard(entry, true);
+
+            rsvpForm.reset();
+            guestsCountWrapper.style.opacity = '1';
+            guestsCountWrapper.style.pointerEvents = 'auto';
+
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+
+        function renderMessageCard(entry, prepend = false) {
+            const card = document.createElement('div');
+            card.className = 'p-4 rounded-2xl bg-cream-100 border border-gold-500/20 transition-all';
+            
+            const badgeClass = entry.isGoing 
+                ? 'text-gold-700 bg-gold-400/20' 
+                : 'text-bronze-700 bg-cream-200';
+            const badgeLabel = entry.eventBadge || (entry.isGoing ? 'Presença Confirmada' : 'Mensagem Enviada');
+
+            card.innerHTML = `
+                <div class="flex items-center justify-between gap-2 mb-1">
+                    <span class="font-serif font-semibold text-bronze-900 text-base">${escapeHTML(entry.name)}</span>
+                    <span class="text-xs font-sans ${badgeClass} px-2.5 py-0.5 rounded-full whitespace-nowrap">${badgeLabel}</span>
+                </div>
+                <p class="font-serif italic text-bronze-800 text-base">
+                    “${escapeHTML(entry.message)}”
+                </p>
+            `;
+
+            if (prepend) {
+                messagesList.prepend(card);
+            } else {
+                messagesList.appendChild(card);
+            }
+        }
+
+        function saveMessage(entry) {
+            try {
+                const existing = JSON.parse(localStorage.getItem('rsvp_kivia_alencar') || '[]');
+                existing.unshift(entry);
+                localStorage.setItem('rsvp_kivia_alencar', JSON.stringify(existing.slice(0, 20)));
+            } catch (err) {}
+        }
+
+        function loadSavedMessages() {
+            try {
+                const existing = JSON.parse(localStorage.getItem('rsvp_kivia_alencar') || '[]');
+                existing.forEach(entry => renderMessageCard(entry, false));
+            } catch (err) {}
+        }
+
+        function escapeHTML(str) {
+            return str.replace(/[&<>"']/g, (m) => ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#39;'
+            }[m]));
+        }
+
+        function triggerFadeUpAnimations() {
+            const elements = document.querySelectorAll('.fade-up-element');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            elements.forEach(el => observer.observe(el));
+        }
+
+        // Inicialização e suporte direto à âncora #confirmacao
+        window.addEventListener('DOMContentLoaded', () => {
+            loadSavedMessages();
+            if (window.location.hash === '#confirmacao') {
+                openInvitation('#confirmacao');
+            } else {
+                document.body.style.overflow = 'hidden';
+            }
+        });
+    </script>
+</body>
+</html>
